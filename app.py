@@ -1,3 +1,4 @@
+
 from pathlib import Path
 import streamlit as st
 import streamlit.components.v1 as components
@@ -42,6 +43,17 @@ st.markdown(
         color: #f0f0e6 !important;
       }
       [data-testid="stMetric"] { background: rgba(48,64,68,.65); border: 1px solid rgba(213,226,220,.16); padding: 12px; }
+      [data-testid="stMetric"] [data-testid="stMetricLabel"],
+      [data-testid="stMetric"] [data-testid="stMetricLabel"] *,
+      [data-testid="stMetric"] [data-testid="stMetricValue"],
+      [data-testid="stMetric"] [data-testid="stMetricValue"] *,
+      [data-testid="stMetric"] [data-testid="stMetricDelta"],
+      [data-testid="stMetric"] [data-testid="stMetricDelta"] * {
+        color: #f0f0e6 !important;
+      }
+      [data-testid="stMetric"] [data-testid="stMetricDelta"] svg {
+        fill: currentColor !important;
+      }
       .hero { padding: 18px 0 12px; border-bottom: 1px solid rgba(213,226,220,.16); }
       .kicker { color: #ffb300; font-size: 12px; font-weight: 800; letter-spacing: .16em; margin: 0 0 9px; }
       .hero h1 { color: #f0f0e6; font-size: clamp(36px, 5vw, 68px); line-height: .9; margin: 0 0 16px; text-transform: uppercase; }
@@ -120,4 +132,3 @@ st.markdown(
     unsafe_allow_html=True,
 )
 st.markdown("<footer>ALERTA·ULTRASÓNICA / MODELO EDUCATIVO / VERSIÓN STREAMLIT</footer>", unsafe_allow_html=True)
-
