@@ -18,6 +18,29 @@ st.markdown(
       html, body, [class*="css"] { font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif; }
       .stApp { background: #0b1518; color: #f0f0e6; }
       [data-testid="stSidebar"] { background: #18272a; border-right: 1px solid rgba(213,226,220,.18); }
+      [data-testid="stSidebar"] h1,
+      [data-testid="stSidebar"] h2,
+      [data-testid="stSidebar"] h3,
+      [data-testid="stSidebar"] p,
+      [data-testid="stSidebar"] label,
+      [data-testid="stSidebar"] [data-testid="stWidgetLabel"],
+      [data-testid="stSidebar"] [data-testid="stWidgetLabel"] p,
+      [data-testid="stSidebar"] [data-testid="stWidgetLabel"] * {
+        color: #f0f0e6 !important;
+      }
+      [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+      [data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+        color: #d5e2dc !important;
+      }
+      [data-testid="stSidebar"] input {
+        color: #18272a !important;
+        background: #f0f0e6 !important;
+        caret-color: #18272a !important;
+      }
+      [data-testid="stSidebar"] [data-baseweb="select"] > div,
+      [data-testid="stSidebar"] [role="slider"] {
+        color: #f0f0e6 !important;
+      }
       [data-testid="stMetric"] { background: rgba(48,64,68,.65); border: 1px solid rgba(213,226,220,.16); padding: 12px; }
       .hero { padding: 18px 0 12px; border-bottom: 1px solid rgba(213,226,220,.16); }
       .kicker { color: #ffb300; font-size: 12px; font-weight: 800; letter-spacing: .16em; margin: 0 0 9px; }
@@ -97,3 +120,4 @@ st.markdown(
     unsafe_allow_html=True,
 )
 st.markdown("<footer>ALERTA·ULTRASÓNICA / MODELO EDUCATIVO / VERSIÓN STREAMLIT</footer>", unsafe_allow_html=True)
+
